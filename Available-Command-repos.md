@@ -1,4 +1,4 @@
-## Custom Commands
+## Custom Scripts
 
 Content will be added here once available
 
